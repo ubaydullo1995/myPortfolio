@@ -104,7 +104,7 @@ span {
     width: 25vw;
     border-radius: 50%;
     animation: floatImage 4s ease-in-out infinite;
-    box-shadow: 0 0 3rem rgba(241, 237, 237, 0.2);
+    box-shadow: 0 0 3rem #f1eded33;
 }
 
 @keyframes floatImage {
@@ -323,6 +323,7 @@ span {
     padding: 1.5rem;
     font-size: 1.6rem;
     background: var(--snd-bg-color);
+    color: var(--text-color);
     border-radius: .8rem;
     margin: .7rem 0;
 }
@@ -445,9 +446,12 @@ span {
     }
 
     .home_content h1,
-    .about_content h2,
-    .heading  {
-        font-size: 2.5rem;
+    .home_content h3,
+    .about_content h3,
+    .heading,
+    .heading>span,
+    .services_box h3 {
+        font-size: 2.2rem;
     }
 
     .homeImg,
@@ -495,9 +499,12 @@ span {
     }
 
     .home_content h1,
-    .about_content h2,
-    .heading  {
-        font-size: 3.5rem;
+    .home_content h3,
+    .about_content h3,
+    .heading,
+    .heading>span,
+    .services_box h3  {
+        font-size: 2rem;
     }
 
     .homeImg,
